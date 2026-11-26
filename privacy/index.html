@@ -38,7 +38,7 @@
   <body>
     <main>
       <h1>Repolog Privacy Policy</h1>
-      <p class="meta">Last updated: February 9, 2026</p>
+      <p class="meta">Last updated: November 26, 2026</p>
 
       <p>
         Repolog is a local-first mobile app for creating photo-based PDF reports.
@@ -67,17 +67,65 @@
 
       <h2>3. Third-party services</h2>
       <ul>
-        <li><strong>RevenueCat:</strong> used for in-app purchase status and restore purchases.</li>
-        <li><strong>Google AdMob:</strong> banner ads for Free plan users only.</li>
+        <li>
+          <strong>RevenueCat:</strong> used for in-app purchase status and restore purchases.
+          RevenueCat may collect a device identifier and purchase history to manage subscriptions.
+          <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Google AdMob:</strong> banner ads for Free plan users only.
+          AdMob may collect device information, advertising identifiers, and usage data to serve ads.
+          On iOS, you will be asked for permission via the App Tracking Transparency prompt before
+          any tracking-based advertising is enabled.
+          <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+        </li>
+        <li id="sentry">
+          <strong>Sentry</strong> (Functional Software, Inc.): used to find and fix crashes and errors,
+          and to count how often a few app features are reached. Repolog sends Sentry:
+          <ul>
+            <li>
+              <strong>Crash and error reports:</strong> the error and stack trace, the app's technical
+              log lines and screen/app state changes from shortly before the error (these can include the
+              internal file name of a photo stored by the app, but not the photo itself), device model and
+              manufacturer, OS version, app version, and device state such as battery level, memory,
+              orientation and network type. Reports of crashes at the operating-system level are created
+              by Sentry's code and are not filtered by the app before sending.
+            </li>
+            <li>
+              <strong>App sessions:</strong> a record each time the app is opened and closed, used to
+              measure how often the app runs without crashing.
+            </li>
+            <li>
+              <strong>Feature counts:</strong> a fixed event name when you first open the Pro screen from a
+              given place or first reach a Free plan limit (8 kinds in total). Each kind is sent at most once
+              per installation. No report content, photos, location or counts of your data are attached.
+            </li>
+            <li>
+              <strong>A random installation ID</strong> that Sentry's code creates on the device. It is
+              used only to count how many installations are affected. It is not your name, email address or
+              advertising ID, and a new ID is created if you reinstall the app.
+            </li>
+          </ul>
+          Your IP address is used by Sentry to receive the data. Repolog's Sentry records do not keep the
+          IP address, but Sentry estimates an approximate location (country, region and sometimes city) from
+          it and keeps that with the report. Before sending, the app removes email addresses from log
+          messages and removes report comments and photo paths from error details. Repolog is not designed to
+          send your report text, photos, precise location, name or email address to Sentry. Development builds
+          do not send anything. There is currently no in-app setting to turn this off.
+          Sentry keeps this data for a limited time (currently 30 days) and then deletes it.
+          <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a>.
+        </li>
       </ul>
       <p>
-        These providers may process data according to their own policies.
+        These providers process data according to their own privacy policies linked above.
+        You can opt out of personalized advertising in your device settings.
       </p>
 
       <h2>4. Data sharing</h2>
       <p>
         Repolog does not sell user data. Data is only shared when necessary to provide purchase or ad features,
-        or when you explicitly export/share files.
+        to find and fix crashes (Sentry, which processes the data on our behalf), or when you explicitly
+        export/share files.
       </p>
 
       <h2>5. Data retention and deletion</h2>
@@ -85,6 +133,11 @@
         <li>You can delete reports/photos in the app.</li>
         <li>You can uninstall the app to remove local app data from your device.</li>
         <li>Exported files remain where you saved them until you delete them.</li>
+        <li>
+          Crash reports, sessions and feature counts sent to Sentry are deleted automatically after Sentry's
+          retention period (currently 30 days). They are not linked to your identity, so we cannot find and
+          delete one person's records on request.
+        </li>
       </ul>
 
       <h2>6. Children</h2>
@@ -100,7 +153,9 @@
 
       <h2>8. Contact</h2>
       <p>
-        For privacy questions, open an issue at
+        For privacy questions, email us at
+        <a href="mailto:doooooraku@gmail.com">doooooraku@gmail.com</a>
+        or open an issue at
         <a href="https://github.com/doooooraku/Repolog/issues">Repolog GitHub Issues</a>.
       </p>
 
