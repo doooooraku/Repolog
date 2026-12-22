@@ -38,7 +38,7 @@
   <body>
     <main>
       <h1>Repolog Privacy Policy</h1>
-      <p class="meta">Last updated: November 26, 2026</p>
+      <p class="meta">Last updated: December 22, 2026</p>
 
       <p>
         Repolog is a local-first mobile app for creating photo-based PDF reports.
@@ -68,8 +68,10 @@
       <h2>3. Third-party services</h2>
       <ul>
         <li>
-          <strong>RevenueCat:</strong> used for in-app purchase status and restore purchases.
+          <strong>RevenueCat:</strong> used for in-app purchase status, restoring purchases, and the
+          screen where you manage or cancel a subscription.
           RevenueCat may collect a device identifier and purchase history to manage subscriptions.
+          If that screen asks why you are canceling, RevenueCat receives the answer you pick.
           <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy Policy</a>.
         </li>
         <li>
@@ -81,7 +83,7 @@
         </li>
         <li id="sentry">
           <strong>Sentry</strong> (Functional Software, Inc.): used to find and fix crashes and errors,
-          and to count how often a few app features are reached. Repolog sends Sentry:
+          and to count which app features are used. Repolog sends Sentry:
           <ul>
             <li>
               <strong>Crash and error reports:</strong> the error and stack trace, the app's technical
@@ -96,14 +98,18 @@
               measure how often the app runs without crashing.
             </li>
             <li>
-              <strong>Feature counts:</strong> a fixed event name when you first open the Pro screen from a
-              given place or first reach a Free plan limit (8 kinds in total). Each kind is sent at most once
-              per installation. No report content, photos, location or counts of your data are attached.
+              <strong>Feature counts:</strong> a fixed event name when you first do certain things in the
+              app, such as opening the Pro screen from a given place, reaching a Free plan limit, reaching a
+              set number of exported PDFs, being asked for a store review, or choosing to tell us why you
+              canceled Pro. Each event name is sent at most once per installation. Apart from these names,
+              we do not send how many reports, photos or PDFs you have, and no report content, typed text,
+              photos, file names or precise location are attached.
             </li>
             <li>
               <strong>A random installation ID</strong> that Sentry's code creates on the device. It is
-              used only to count how many installations are affected. It is not your name, email address or
-              advertising ID, and a new ID is created if you reinstall the app.
+              used only to count how many installations are affected by a problem or have sent a feature
+              count. It is not your name, email address or advertising ID, and a new ID is created if you
+              reinstall the app.
             </li>
           </ul>
           Your IP address is used by Sentry to receive the data. Repolog's Sentry records do not keep the
@@ -124,8 +130,9 @@
       <h2>4. Data sharing</h2>
       <p>
         Repolog does not sell user data. Data is only shared when necessary to provide purchase or ad features,
-        to find and fix crashes (Sentry, which processes the data on our behalf), or when you explicitly
-        export/share files.
+        to find and fix crashes and count which features are used (Sentry, which processes the data on our
+        behalf), to learn why subscriptions are canceled (RevenueCat, if you answer that question), or when
+        you explicitly export/share files.
       </p>
 
       <h2>5. Data retention and deletion</h2>
@@ -136,7 +143,9 @@
         <li>
           Crash reports, sessions and feature counts sent to Sentry are deleted automatically after Sentry's
           retention period (currently 30 days). They are not linked to your identity, so we cannot find and
-          delete one person's records on request.
+          delete one person's records on request. We keep only monthly totals of feature counts and
+          cancellation reasons, without installation IDs. Answers you give on the subscription management
+          screen are kept by RevenueCat under its own policy.
         </li>
       </ul>
 
